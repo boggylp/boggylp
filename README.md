@@ -38,7 +38,7 @@ Philosophy:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup-primitives.webp">
-    <img src="./assets/ai-setup-primitives-light.webp" width="1455" alt="Animated terminal tour of my AI setup: a cross-cutting Router above always-loaded instructions, on-demand knowledge, and executed hooks and apps, with agent-host execution">
+    <img src="./assets/ai-setup-primitives-light.webp" width="1455" alt="Animated terminal tour of my AI setup: Router connects to all three layer wrappers in both directions, separate from permission arrows">
   </picture>
   <br>
   <sub>my AI setup primitives, animated right in the terminal</sub>
