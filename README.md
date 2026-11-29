@@ -51,4 +51,4 @@ Everybody develops their own opinions, so I am no exception to the rule:
   <sub>actual footage of me at work</sub>
 </p>
 
-You have reached the end of this profile.
+You have reached the end of this profile. Also on [LinkedIn](https://www.linkedin.com/in/bogambe/).
