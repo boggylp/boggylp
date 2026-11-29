@@ -2,49 +2,30 @@
 
 > "Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better." - Edsger W. Dijkstra
 
-Welcome to my GitHub! I'm a freelance full-stack software engineer specializing in cloud-based solutions using .NET, TypeScript and Azure. I contribute to many clients' internal shared packages and frameworks on all fronts: frontend, backend, and DevOps.
-
-## 🛠️ My Toolbox
-
-Here are some of the technologies I work with regularly:
-
-<div>
-  <img src="./assets/azure.png" width="32" height="32" alt="azure">
-  <img src="./assets/csharp.png" width="32" height="32" alt="csharp">
-  <img src="./assets/dotnet.png" width="32" height="32" alt="dotnet">
-  <img src="./assets/react.png" width="32" height="32" alt="react">
-  <img src="./assets/typescript.png" width="32" height="32" alt="typescript">
-</div>
-
-- Languages: C#, JavaScript/TypeScript, Python, Go, PowerShell (and Rust, if I ever find the time)
-- Frontend: React, Redux, TanStack Query, Webpack, Rspack, Tailwind CSS
-- Backend: Microsoft .NET, Python
-- Cloud & DevOps: Azure Services (Functions, App Services, Storage), Azure Bicep
-- Databases: SQL Server, SQLite, Azure Cosmos DB, Azure Table Storage
-- Other Tools: Git, Azure Pipelines for CI/CD
+I'm an independent senior software engineer based in Zagreb, Croatia, working remotely through Bogambe d.o.o. on production SaaS products. I deliver multi-tenant services across the full lifecycle, from application code and user-facing tools to cloud infrastructure, CI/CD, and shared internal packages.
 
 ## 🤖 Agentic Development
 
-Daily drivers: Claude Code, [Pi](https://github.com/earendil-works/pi), and [oh-my-pi](https://github.com/can1357/oh-my-pi). Own your [harness](https://earendil.com/posts/what-is-a-harness/) and keep it [minimal](https://www.youtube.com/watch?v=RjfbvDXpFls), models come and go. Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
+Daily drivers: Claude Code, [Pi](https://github.com/earendil-works/pi), and [oh-my-pi](https://github.com/can1357/oh-my-pi). Own your [harness](https://earendil.com/posts/what-is-a-harness/) and keep it [minimal](https://www.youtube.com/watch?v=RjfbvDXpFls), because models come and go. Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
 
 Philosophy:
 
 - Simplicity is king. Minimal config, minimal surface area.
 - Why use many word when few word do trick.
 - Terminal-first. CLI tools over GUIs.
-- Tool-agnostic. Works with any agent that reads markdown.
+- Tool-agnostic. Instructions should outlive any single agent.
 - No vendor lock-in. Plain markdown files, no proprietary formats.
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup-primitives.webp">
-    <img src="./assets/ai-setup-primitives-light.webp" width="1472" alt="Animated terminal tour of my AI setup: Router connects to all three layer wrappers in both directions, separate from permission arrows">
+    <img src="./assets/ai-setup-primitives-light.webp" width="1472" alt="Animated terminal tour of my AI setup primitives">
   </picture>
   <br>
   <sub>my AI setup primitives, animated right in the terminal</sub>
 </p>
 
-<sub>I became an [accidental open source contributor](https://github.com/nicobailon/pi-subagents/pull/1804).</sub>
+<sub>Merged open-source contributions: [pi-subagents#1804](https://github.com/nicobailon/pi-subagents/pull/1804), [fff#906](https://github.com/dmtrKovalenko/fff/pull/906).</sub>
 
 <p align="center">
   <img src="./assets/lies-chart-rounded.png" alt="amount of lies">
