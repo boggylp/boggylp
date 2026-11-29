@@ -25,7 +25,7 @@ Here are some of the technologies I work with regularly:
 
 ## 🤖 Agentic Development
 
-Daily drivers: Claude Code and [Pi](https://github.com/earendil-works/pi). Own your [harness](https://earendil.com/posts/what-is-a-harness/) and keep it [minimal](https://www.youtube.com/watch?v=RjfbvDXpFls), models come and go. Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
+Daily drivers: Claude Code, [Pi](https://github.com/earendil-works/pi), and [oh-my-pi](https://github.com/can1357/oh-my-pi). Own your [harness](https://earendil.com/posts/what-is-a-harness/) and keep it [minimal](https://www.youtube.com/watch?v=RjfbvDXpFls), models come and go. Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
 
 Philosophy:
 
@@ -38,7 +38,7 @@ Philosophy:
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup-primitives.webp">
-    <img src="./assets/ai-setup-primitives-light.webp" width="1455" alt="Animated terminal tour of my AI setup: Router connects to all three layer wrappers in both directions, separate from permission arrows">
+    <img src="./assets/ai-setup-primitives-light.webp" width="1472" alt="Animated terminal tour of my AI setup: Router connects to all three layer wrappers in both directions, separate from permission arrows">
   </picture>
   <br>
   <sub>my AI setup primitives, animated right in the terminal</sub>
