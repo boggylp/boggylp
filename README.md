@@ -2,7 +2,7 @@
 
 > "Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better." - Edsger W. Dijkstra
 
-I'm a senior software engineer from 🇭🇷, working remotely through my own company, Bogambe d.o.o. Most of my time goes into building production SaaS products and the internal tooling around them. On the side, I tinker with my AI setup, mod old PES games, drop occasional open-source PRs, and build whatever random tool catches my interest. If something annoys me twice in a week, I'll usually automate it or fix it.
+I'm a senior software engineer from 🇭🇷, working remotely through my own company, Bogambe d.o.o. Most of my time goes into building production SaaS products and the internal tooling around them. On the side, I constantly tinker with my AI setup, build helper tools for PES, drop occasional open-source PRs, and hack on whatever else catches my interest. If something annoys me twice in a week, I'll usually automate it or fix it.
 
 ## 🤖 Agentic Development
 
