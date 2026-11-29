@@ -2,7 +2,7 @@
 
 > "Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better." - Edsger W. Dijkstra
 
-I'm an independent senior software engineer based in Zagreb, Croatia, working remotely through Bogambe d.o.o. on production SaaS products. I deliver multi-tenant services across the full lifecycle, from application code and user-facing tools to cloud infrastructure, CI/CD, and shared internal packages.
+I'm a senior software engineer from 🇭🇷, working remotely through my own company, Bogambe d.o.o. Most of my time goes into building production SaaS products and the internal tooling around them. If something annoys me twice in a week, I'll usually automate it or fix it.
 
 ## 🤖 Agentic Development
 
