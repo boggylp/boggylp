@@ -1,8 +1,8 @@
 # Hi, I'm Goran, nice to meet you
 
-Senior software engineer in Croatia ![🇭🇷](./assets/croatia.png). I build production SaaS products and the internal tools around them.
-
 [![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/bogambe/) [![Email bogambe@gmail.com](./assets/email.svg)](mailto:bogambe@gmail.com)
+
+Senior software engineer in Croatia ![🇭🇷](./assets/croatia.png). I build production SaaS products and the internal tools around them.
 
 ![My desk with two monitors, a microphone and headphones](./assets/desk.svg) ![My AI setup illustrated as a modular synthesizer with patch cables](./assets/synth.svg)
 
