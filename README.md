@@ -21,13 +21,11 @@ Apparently I'd rather [write a plugin](https://github.com/boggylp/digital-world/
 ## 💭 Philosophy
 
 - Simplicity is king. Minimal config, minimal surface area.
-- Why use many word when few word do trick.
 - Terminal-first. CLI tools over GUIs.
-- Tool-agnostic. Instructions should outlive any single agent.
 - No vendor lock-in. Plain markdown files, no proprietary formats.
+- [File over app](https://stephango.com/file-over-app).
 - Good primitives beat special cases.
 - Documentation should explain decisions, not retell the code.
-- Models come and go. Own your harness.
 
 Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
 
