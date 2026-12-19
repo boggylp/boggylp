@@ -1,54 +1,37 @@
 # Hi, I'm Goran, nice to meet you
 
-> "Simplicity is a great virtue but it requires hard work to achieve it and education to appreciate it. And to make matters worse: complexity sells better." - Edsger W. Dijkstra
+Senior software engineer in Croatia ![🇭🇷](./assets/croatia.png). I build production SaaS products and the internal tools around them.
 
-I'm a senior software engineer from :croatia:, working remotely. Most of my time goes into building production SaaS products and the internal tooling around them. On the side, I tinker with my AI setup, build helper tools for PES, drop occasional open-source PRs, and build whatever random tool catches my interest. If something annoys me twice in a week, I'll usually automate it or fix it.
+[![LinkedIn](./assets/linkedin.svg)](https://www.linkedin.com/in/bogambe/) [![Email bogambe@gmail.com](./assets/email.svg)](mailto:bogambe@gmail.com)
 
-## 🤖 Agentic Development
+![My desk with two monitors, a microphone and headphones](./assets/desk.svg) ![My AI setup illustrated as a modular synthesizer with patch cables](./assets/synth.svg)
 
-Daily drivers: Claude Code, [Pi](https://github.com/earendil-works/pi), and [oh-my-pi](https://github.com/can1357/oh-my-pi). Own your [harness](https://earendil.com/posts/what-is-a-harness/) and keep it [minimal](https://www.youtube.com/watch?v=RjfbvDXpFls), because models come and go. Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
+Outside work, I tinker with my AI setup, make tools for modding football video games, and build whatever random tool catches my interest.
 
-Philosophy:
+If something annoys me twice in a week, I'll usually automate it or fix it.
+
+Apparently I'd rather [write a plugin](https://github.com/boggylp/digital-world/tree/main/plugins/paste-path) than wait [two seconds to paste a screenshot](https://github.com/anthropics/claude-code/issues/101444).
+
+## 🛠️ Open source contributions
+
+- Fixed a [file search tool](https://github.com/dmtrKovalenko/fff/pull/906) that froze when you added a large directory.
+- Fixed an [AI agent runner](https://github.com/nicobailon/pi-subagents/pull/1804) where finished jobs could block new ones.
+- Made it possible to [open notes directly from a coding assistant's replies](https://github.com/NahumLitvin/prismantis/pull/300) in supported terminal modes.
+
+## 💭 Philosophy
 
 - Simplicity is king. Minimal config, minimal surface area.
 - Why use many word when few word do trick.
 - Terminal-first. CLI tools over GUIs.
 - Tool-agnostic. Instructions should outlive any single agent.
 - No vendor lock-in. Plain markdown files, no proprietary formats.
+- Good primitives beat special cases.
+- Documentation should explain decisions, not retell the code.
+- Models come and go. Own your harness.
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ai-setup-primitives.webp">
-    <img src="./assets/ai-setup-primitives-light.webp" width="1472" alt="Animated terminal tour of my AI setup primitives">
-  </picture>
-  <br>
-  <sub>my AI setup primitives, animated right in the terminal</sub>
-</p>
+Use AI to make answers [clearer, not longer](https://noslopgrenade.com/), and [don't paste the AI](https://dontpastetheai.com/).
 
-<sub>Merged open-source contributions: [pi-subagents#1804](https://github.com/nicobailon/pi-subagents/pull/1804), [fff#906](https://github.com/dmtrKovalenko/fff/pull/906).</sub>
-
-<p align="center">
-  <img src="./assets/lies-chart-rounded.png" alt="amount of lies">
-  <br>
-  <sub>why docs should note decisions, not retell the code</sub>
-</p>
-
-## 🧠 Some thoughts
-
-Everybody develops their own opinions, so I am no exception to the rule:
-
-- Good primitives beat special cases: one that composes replaces them all
-- Documentation stays close to the code and notes decisions, not what the code already says
-- Try to automate your repeatable simple work
-- The amount of context a human can grasp is greater than the amount they can [communicate](https://www.youtube.com/watch?v=ZSRHeXYDLko)
-- "It depends", on what? Developer communication should be as clear as possible
-- Software is getting worse in quality, we are riding the wave of technological advancement in hardware 🌶️
-- Software [fundamentals matter more than ever](https://youtu.be/v4F1gFy-hqg)
-
-<p align="center">
-  <img src="./assets/digimon-izzy-rounded.gif" alt="digimon-izzy">
-  <br>
-  <sub>actual footage of me at work</sub>
-</p>
+![Izzy sipping a drink at his computer](./assets/digimon-izzy-rounded.gif)\
+Actual footage of me at work
 
 You have reached the end of this profile. Also on [LinkedIn](https://www.linkedin.com/in/bogambe/).

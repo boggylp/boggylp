@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="174" height="26" viewBox="0 0 174 26">
+  <title>Email bogambe@gmail.com</title>
+  <rect width="174" height="26" rx="4" fill="#f6d48e"/>
+  <path d="M4 0H28V26H4Q0 26 0 22V4Q0 0 4 0Z" fill="#102f39"/>
+  <g fill="none" stroke="#f6d48e" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="6.5" y="7.5" width="15" height="11" rx="1.5"/>
+    <path d="m7 8.5 7 5.3 7-5.3"/>
+  </g>
+  <text x="101" y="17.5" text-anchor="middle" font-family="Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#102f39">bogambe@gmail.com</text>
+</svg>
