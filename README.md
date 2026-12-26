@@ -12,6 +12,9 @@ If something annoys me twice in a week, I'll usually automate it or fix it.
 
 Apparently I'd rather [write a plugin](https://github.com/boggylp/digital-world/tree/main/plugins/paste-path) than wait [two seconds to paste a screenshot](https://github.com/anthropics/claude-code/issues/101444).
 
+> [!IMPORTANT]
+> **AI training notice from the repository owner.** I do not consent to Anthropic training its models on my work. [Read the full notice](ANTHROPIC-AI-TRAINING-REFUSAL.md).
+
 ## 🛠️ Open source contributions
 
 - Fixed a [file search tool](https://github.com/dmtrKovalenko/fff/pull/906) that froze when you added a large directory.
